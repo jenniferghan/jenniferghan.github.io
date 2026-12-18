@@ -3,136 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jen Han · Chemical Engineering</title>
-  <meta name="description" content="Jen Han, chemical engineering student. Education, experience, projects and resume.">
-
+  <title>About · Jennifer Han</title>
+  <meta name="description" content="Jennifer Han, Chemical and Biomolecular Engineering student at Rice University.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Karla:wght@400;500&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-  <main class="page">
+  <!-- ===== TABS (the same on every page) ===== -->
+  <header class="top">
+    <a href="index.html" class="name">Jennifer Han</a>
+    <nav class="tabs">
+      <a href="index.html" class="active" aria-current="page">About</a>
+      <a href="research.html">Research</a>
+      <a href="experience.html">Experience</a>
+      <a href="involvement.html">Involvement</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </header>
 
-    <!-- ============ INTRO ============ -->
-    <header class="intro">
+  <main class="page">
+    <section class="intro">
       <div class="intro-text">
-        <h1>Jen Han</h1>
-        <!-- PLACEHOLDER: your school and year -->
-        <p class="role">Chemical engineering student at [University], class of [Year]</p>
+        <h1>Jennifer Han</h1>
+        <p class="role">Chemical &amp; Biomolecular Engineering · Rice University · Class of 2029</p>
         <p class="bio">
-          <!-- PLACEHOLDER: 2-3 sentences in your own voice. Write it like you'd say it out loud. -->
-          I like figuring out how things are made, and how to make them cleaner, cheaper,
-          and a little less wasteful. Most days you'll find me in the lab, in a study room
-          with too many tabs open, or looking for the best coffee near campus.
+          I'm a second-year ChBE student who wants to work in R&amp;D for consumer products,
+          the everyday things people actually pick up off the shelf. Right now I'm in the
+          Biswal Lab, turning citrus peels into a cleaner way to clean up oil deposits.
         </p>
+        <!-- Edit this sentence to add a bit more of you: hobbies, hometown, what you're into -->
+        <p class="bio">Outside the lab you'll find me with Rice's rocket team, at SWE and AIChE events,
+          or [something you love doing].</p>
         <p class="links">
-          <!-- PLACEHOLDER: your real email and LinkedIn -->
-          <a href="mailto:your.email@example.com">Email</a>
-          <a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
-          <a href="resume.pdf" target="_blank">Resume (PDF)</a>
+          <a href="mailto:collegejenniferhan@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="resume.html">Resume</a>
         </p>
       </div>
-      <figure class="portrait">
-        <!-- PLACEHOLDER: upload a photo named "photo.jpg" into the cheme folder -->
-        <img src="photo.jpg" alt="Jen Han" onerror="this.remove()">
+      <!-- ===== HEADSHOT =====
+           Upload your photo into the cheme folder and name it exactly: headshot.jpg
+           It will show up here automatically. -->
+      <figure class="headshot">
+        <img src="headshot.jpg" alt="Headshot of Jennifer Han" onerror="this.remove()">
+        <figcaption>headshot</figcaption>
       </figure>
-    </header>
-
-    <!-- ============ CURRENTLY (the "personality" bit, edit freely) ============ -->
-    <section class="now">
-      <p><span class="label">Currently</span>
-        <!-- PLACEHOLDER: update this whenever you like -->
-        looking for a [Summer 2027] internship in [process / energy / pharma].
-        Taking [Thermo II]. Reading <em>[a book you like]</em>.
-      </p>
     </section>
 
-    <!-- ============ EDUCATION ============ -->
+    <section class="now">
+      <p><span class="label">Currently</span>
+        researching bio-based microemulsions in the Biswal Lab, and looking for
+        R&amp;D opportunities in consumer products.</p>
+    </section>
+
     <section class="block">
       <h2>Education</h2>
       <div class="entries">
-        <article class="entry">
-          <div class="entry-top">
-            <h3>[University Name]</h3>
-            <span class="when">[Year] – [Year]</span>
-          </div>
-          <p class="where">B.S. Chemical Engineering · GPA [x.xx]</p>
-          <p>Coursework in material &amp; energy balances, thermodynamics, fluid mechanics,
-            organic chemistry, heat &amp; mass transfer. [Edit to match yours.]</p>
-          <p class="aside">[Dean's List, AIChE, scholarships, etc.]</p>
-        </article>
+      <article class="entry">
+        <div class="entry-top">
+          <h3>Rice University</h3>
+          <span class="when">2025 – 2029</span>
+        </div>
+        <p class="where">B.S. Chemical &amp; Biomolecular Engineering · George R. Brown School of Engineering · GPA 3.64</p>
+        <p class="aside">Coursework: Chemical Engineering Fundamentals, Honors Organic Chemistry, General Chemistry I &amp; II, Mechanics and E&amp;M, Differential Equations, Multivariable Calculus, Applied Engineering Programming</p>
+      </article>
       </div>
     </section>
 
-    <!-- ============ EXPERIENCE ============ -->
     <section class="block">
-      <h2>Experience</h2>
+      <h2>Highlights</h2>
       <div class="entries">
-        <!-- PLACEHOLDER: copy one <article> per job, internship or research position -->
-        <article class="entry">
-          <div class="entry-top">
-            <h3>[Position Title]</h3>
-            <span class="when">[Mon Year] – [Mon Year]</span>
-          </div>
-          <p class="where">[Company or Lab], [City]</p>
-          <ul>
-            <li>[What you did, starting with a verb. e.g. "Ran 20+ titration experiments..."]</li>
-            <li>[A result with a number if you can. e.g. "Cut sample prep time by 15%"]</li>
-          </ul>
-        </article>
-        <article class="entry">
-          <div class="entry-top">
-            <h3>[Position Title]</h3>
-            <span class="when">[Mon Year] – [Mon Year]</span>
-          </div>
-          <p class="where">[Organization], [City]</p>
-          <ul>
-            <li>[Responsibility or accomplishment]</li>
-            <li>[Responsibility or accomplishment]</li>
-          </ul>
-        </article>
+        <ul class="plain">
+          <li><strong>Best Overall Poster</strong>, 2026 Rice Summer Undergraduate Symposium, out of 150+ presenters</li>
+          <li>Summer Undergraduate Research Fellow, Rice OURI, 2026</li>
+          <li>Externships with <strong>Procter &amp; Gamble</strong> and <strong>Sasol Chemicals</strong></li>
+        </ul>
+        <p class="more"><a href="research.html">See my research →</a></p>
       </div>
     </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="block">
-      <h2>Projects</h2>
-      <div class="entries">
-        <!-- PLACEHOLDER: replace with your real projects -->
-        <article class="entry">
-          <div class="entry-top">
-            <h3>[Project Name]</h3>
-            <span class="when">[Course / Research]</span>
-          </div>
-          <p>[One or two sentences: the problem, what you did, what you found.]</p>
-        </article>
-        <article class="entry">
-          <div class="entry-top">
-            <h3>[Project Name]</h3>
-            <span class="when">[Team / Club]</span>
-          </div>
-          <p>[e.g. Chem-E Car, a design competition, a lab you're proud of.]</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS ============ -->
-    <section class="block">
-      <h2>Skills</h2>
-      <dl class="skills">
-        <!-- PLACEHOLDER: keep what you know, delete the rest -->
-        <dt>Lab</dt><dd>Titration, UV-Vis spectroscopy, chromatography, lab safety</dd>
-        <dt>Software</dt><dd>Excel, MATLAB, Aspen Plus, AutoCAD</dd>
-        <dt>Other</dt><dd>Technical writing, presenting, working on teams</dd>
-      </dl>
-    </section>
-
-    <footer>
-      <p>Thanks for stopping by. The best way to reach me is <a href="mailto:your.email@example.com">email</a>.</p>
-    </footer>
 
   </main>
+
+  <footer class="page foot">
+    <p>Thanks for stopping by. The best way to reach me is <a href="mailto:collegejenniferhan@gmail.com">email</a>
+      or <a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </footer>
 </body>
 </html>
