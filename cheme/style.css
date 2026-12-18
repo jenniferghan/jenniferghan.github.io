@@ -1,5 +1,5 @@
 /* =========================================================
-   Jen Han: Chemical Engineering page
+   Jennifer Han: Chemical Engineering site
    Neutral and minimal. Change the colors in :root to restyle.
    ========================================================= */
 :root {
@@ -24,47 +24,89 @@ body {
 a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 a:hover { text-decoration-color: var(--accent); color: var(--accent); }
 
-.page { max-width: 760px; margin: 0 auto; padding: 96px 28px 64px; }
+.page { max-width: 780px; margin: 0 auto; padding: 0 28px; }
+main.page { padding-top: 64px; padding-bottom: 24px; min-height: 60vh; }
 
-/* ---------- Intro ---------- */
-.intro { display: flex; justify-content: space-between; gap: 40px; align-items: flex-start; }
+/* ---------- Top bar with tabs ---------- */
+.top {
+  position: sticky; top: 0; z-index: 5;
+  max-width: 780px; margin: 0 auto; padding: 22px 28px 0;
+  display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  font-family: "Karla", sans-serif;
+}
+.name { text-decoration: none; font-family: "Newsreader", serif; font-size: 1.15rem; padding-bottom: 12px; }
+.tabs { display: flex; gap: 24px; font-size: 0.92rem; }
+.tabs a {
+  text-decoration: none; color: var(--soft);
+  padding-bottom: 12px; border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.tabs a:hover { color: var(--ink); }
+.tabs a.active { color: var(--ink); border-bottom-color: var(--accent); }
+
+/* ---------- About intro + headshot ---------- */
+.intro { display: flex; justify-content: space-between; gap: 44px; align-items: flex-start; }
 h1 { font-weight: 400; font-size: 2.6rem; letter-spacing: -0.01em; line-height: 1.1; }
-.role { font-family: "Karla", sans-serif; font-size: 0.95rem; color: var(--soft); margin: 10px 0 26px; }
-.bio { max-width: 34em; }
-.links { margin-top: 22px; font-family: "Karla", sans-serif; font-size: 0.95rem; display: flex; gap: 22px; flex-wrap: wrap; }
+.role { font-family: "Karla", sans-serif; font-size: 0.95rem; color: var(--soft); margin: 10px 0 24px; }
+.bio { max-width: 32em; margin-bottom: 14px; }
+.links { margin-top: 20px; font-family: "Karla", sans-serif; font-size: 0.95rem; display: flex; gap: 22px; flex-wrap: wrap; }
 
-.portrait { flex-shrink: 0; width: 150px; }
-.portrait img { width: 150px; height: 190px; object-fit: cover; filter: grayscale(15%); }
+.headshot {
+  position: relative; flex-shrink: 0;
+  width: 200px; aspect-ratio: 4 / 5;
+  border: 1px solid var(--line); background: #ece8e0;
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.headshot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.headshot figcaption { font-family: "Karla", sans-serif; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); padding-bottom: 14px; }
+
+/* ---------- Page intro on the other tabs ---------- */
+.lede { margin-bottom: 8px; }
+.lede p { color: var(--soft); margin-top: 12px; max-width: 34em; }
 
 /* ---------- "Currently" note ---------- */
-.now { margin: 56px 0 8px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-style: italic; color: var(--soft); }
+.now { margin: 52px 0 0; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-style: italic; color: var(--soft); }
 .label { font-family: "Karla", sans-serif; font-style: normal; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-right: 10px; }
 
 /* ---------- Sections: label on the left, content on the right ---------- */
-.block { display: grid; grid-template-columns: 140px 1fr; gap: 24px; padding: 44px 0 8px; }
+.block { display: grid; grid-template-columns: 140px 1fr; gap: 24px; padding: 44px 0 4px; }
 h2 { font-family: "Karla", sans-serif; font-weight: 500; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); padding-top: 6px; }
 
 .entry { margin-bottom: 30px; }
-.entry-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-h3 { font-weight: 500; font-size: 1.1rem; }
+.entry-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+h3 { font-weight: 500; font-size: 1.1rem; line-height: 1.35; }
 .when { font-family: "Karla", sans-serif; font-size: 0.85rem; color: var(--soft); white-space: nowrap; }
-.where { font-style: italic; color: var(--soft); margin-bottom: 6px; }
+.where { font-style: italic; color: var(--soft); margin: 2px 0 6px; }
 .aside { color: var(--soft); font-size: 0.95rem; margin-top: 4px; }
-.entry ul { padding-left: 1.1em; }
-.entry li { margin-bottom: 4px; }
-.entry li::marker { color: var(--accent); }
+ul { padding-left: 1.1em; }
+li { margin-bottom: 4px; }
+li::marker { color: var(--accent); }
+.plain li { margin-bottom: 8px; }
+.more { margin-top: 14px; font-family: "Karla", sans-serif; font-size: 0.95rem; }
 
 /* ---------- Skills ---------- */
 .skills { display: grid; grid-template-columns: 90px 1fr; row-gap: 10px; }
 .skills dt { font-family: "Karla", sans-serif; font-size: 0.9rem; color: var(--soft); padding-top: 2px; }
 
+/* ---------- Resume viewer ---------- */
+.resume-frame { display: block; width: 100%; height: 1000px; margin-top: 28px; border: 1px solid var(--line); background: #fff; }
+
 /* ---------- Footer ---------- */
-footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.95rem; }
+.foot { margin-top: 48px; padding-top: 20px; padding-bottom: 48px; color: var(--soft); font-size: 0.95rem; }
+.foot p { border-top: 1px solid var(--line); padding-top: 20px; }
 
 /* ---------- Phones ---------- */
-@media (max-width: 640px) {
+@media (max-width: 680px) {
   body { font-size: 17px; }
-  .page { padding-top: 56px; }
+  .top { padding-top: 14px; }
+  .name { width: 100%; padding-bottom: 6px; }
+  .tabs { gap: 4px 16px; flex-wrap: wrap; width: 100%; font-size: 0.88rem; }
+  .tabs a { padding-bottom: 8px; }
+  main.page { padding-top: 40px; }
   .intro { flex-direction: column-reverse; gap: 24px; }
+  .headshot { width: 160px; }
   .block { grid-template-columns: 1fr; gap: 10px; padding-top: 36px; }
+  .entry-top { flex-direction: column; gap: 0; }
+  .resume-frame { height: 600px; }
 }
