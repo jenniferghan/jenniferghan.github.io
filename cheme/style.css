@@ -1,0 +1,99 @@
+/* =========================================================
+   Jen Han: Chemical Engineering Portfolio styles
+   TIP: change the colors in :root to restyle the whole page.
+   ========================================================= */
+:root {
+  --navy: #14324a;      /* headings & dark areas */
+  --teal: #1f8a8a;      /* main accent */
+  --teal-dark: #176c6c;
+  --light: #f4f8fa;     /* alternate section background */
+  --text: #2b3a45;
+  --muted: #66778a;
+  --white: #ffffff;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Inter", sans-serif; color: var(--text); background: var(--white); line-height: 1.7; }
+h1, h2, h3 { color: var(--navy); line-height: 1.25; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* ---------- Navigation ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 7vw; background: var(--white); border-bottom: 1px solid #e3eaef;
+}
+.logo { font-weight: 700; font-size: 1.2rem; color: var(--navy); }
+.nav nav { display: flex; gap: 24px; font-size: 0.92rem; }
+.nav nav a:hover { color: var(--teal); }
+
+/* ---------- Buttons ---------- */
+.btn { display: inline-block; padding: 11px 24px; border-radius: 8px; font-weight: 500; transition: 0.2s; }
+.btn-primary { background: var(--teal); color: var(--white); }
+.btn-primary:hover { background: var(--teal-dark); }
+.btn-outline { border: 1.5px solid var(--navy); color: var(--navy); }
+.btn-outline:hover { background: var(--navy); color: var(--white); }
+.hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-buttons.center { justify-content: center; margin-top: 24px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  display: grid; grid-template-columns: 260px 1fr; gap: 50px; align-items: center;
+  padding: 80px 7vw; background: linear-gradient(135deg, #eaf4f6, var(--white));
+}
+.hero-photo {
+  position: relative; width: 260px; height: 260px; border-radius: 50%; overflow: hidden;
+  background: #d5e6ea; display: flex; align-items: center; justify-content: center;
+  border: 6px solid var(--white); box-shadow: 0 10px 30px rgba(20, 50, 74, 0.12);
+}
+.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-label { color: var(--muted); }
+.hero h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); }
+.subtitle { color: var(--teal); font-weight: 600; margin: 6px 0 16px; }
+.lead { color: var(--muted); font-size: 1.08rem; max-width: 600px; margin-bottom: 26px; }
+
+/* ---------- Sections ---------- */
+.section { padding: 80px 7vw; }
+.section.alt { background: var(--light); }
+.section h2 { font-size: 2rem; margin-bottom: 34px; text-align: center; }
+.section h2::after { content: ""; display: block; width: 50px; height: 3px; background: var(--teal); margin: 12px auto 0; border-radius: 2px; }
+.narrow { max-width: 760px; margin: 0 auto; text-align: center; }
+
+/* ---------- Education / Experience timeline ---------- */
+.timeline { max-width: 860px; margin: 0 auto; display: grid; gap: 22px; }
+.item { background: var(--white); border-left: 4px solid var(--teal); border-radius: var(--radius); padding: 24px 28px; box-shadow: 0 4px 16px rgba(20, 50, 74, 0.06); }
+.item-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.date { color: var(--muted); font-size: 0.9rem; }
+.item-sub { color: var(--teal); font-weight: 500; margin-bottom: 10px; }
+.item p { margin-bottom: 6px; }
+.item ul { padding-left: 20px; }
+
+/* ---------- Projects ---------- */
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { background: var(--white); border-radius: var(--radius); padding: 26px; box-shadow: 0 4px 16px rgba(20, 50, 74, 0.06); }
+.card h3 { margin: 10px 0 8px; }
+.card p { color: var(--muted); font-size: 0.95rem; }
+.tag { display: inline-block; font-size: 0.75rem; font-weight: 600; color: var(--teal-dark); background: #dff0f0; padding: 3px 10px; border-radius: 999px; }
+
+/* ---------- Skills ---------- */
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1000px; margin: 0 auto; }
+.skills-grid > div { border: 1px solid #e3eaef; border-radius: var(--radius); padding: 24px; }
+.skills-grid h3 { margin-bottom: 8px; color: var(--teal-dark); }
+
+/* ---------- Contact ---------- */
+.contact { text-align: center; }
+
+footer { text-align: center; padding: 26px; font-size: 0.85rem; color: var(--muted); }
+
+/* ---------- Phones & small screens ---------- */
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .hero-photo { margin: 0 auto; width: 200px; height: 200px; }
+  .hero-buttons { justify-content: center; }
+  .lead { margin-left: auto; margin-right: auto; }
+  .card-grid, .skills-grid { grid-template-columns: 1fr; }
+  .nav nav { display: none; }
+}
