@@ -110,3 +110,10 @@ li::marker { color: var(--accent); }
   .entry-top { flex-direction: column; gap: 0; }
   .resume-frame { height: 600px; }
 }
+
+/* "Open to..." line under the intro */
+.open { margin-top: 18px; font-family: "Karla", sans-serif; font-size: 0.92rem; color: var(--accent); }
+.open::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-right: 9px; vertical-align: middle; }
+.now p + p { margin-top: 10px; }
+.links { margin-top: 14px; }
+.now em { font-style: normal; }
