@@ -171,3 +171,7 @@ li::marker { color: var(--accent); }
 .flip-badge { background: #f7f0e1; }
 .flip-badge img { object-fit: contain; }
 .flip-sasol img { object-position: center 35%; }
+.flip-hint { font-size: 0.75rem; letter-spacing: 0.04em; }
+.hint-tap { display: none; }
+@media (hover: none) { .hint-hover { display: none; } .hint-tap { display: inline; } }
+.flip:hover .flip-hint, .flip:focus .flip-hint { opacity: 0; }
