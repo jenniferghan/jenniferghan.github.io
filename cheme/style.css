@@ -117,3 +117,18 @@ li::marker { color: var(--accent); }
 .now p + p { margin-top: 10px; }
 .links { margin-top: 14px; }
 .now em { font-style: normal; }
+
+/* Smucker "summer" badge, tucked on the corner of the headshot */
+.headshot .badge {
+  position: absolute; left: -26px; bottom: -22px; z-index: 2;
+  width: 104px; height: 104px; display: block;
+  border-radius: 50%; overflow: hidden;
+  border: 4px solid var(--paper);
+  box-shadow: 0 2px 8px rgba(31, 29, 26, 0.12);
+  transform: rotate(-8deg); transition: transform 0.2s;
+}
+.headshot .badge:hover { transform: rotate(0deg) scale(1.06); }
+.headshot .badge img { position: static; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 680px) {
+  .headshot .badge { width: 72px; height: 72px; left: auto; right: -22px; bottom: -16px; }
+}
