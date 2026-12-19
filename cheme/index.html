@@ -19,15 +19,21 @@
   .wrap { max-width:1180px; margin:0 auto; padding:0 40px; }
 
   /* masthead */
-  .mast { display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-bottom:2px solid var(--rule); font-family:"Work Sans",sans-serif; font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
+  html { scroll-padding-top:70px; }
+  .mast { position:sticky; top:0; z-index:20; background:var(--paper); display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-bottom:2px solid var(--rule); font-family:"Work Sans",sans-serif; font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
   .mast nav a { margin-left:22px; text-decoration:none; }
   .mast nav a:hover { color:var(--rust); }
-  /* JH monogram */
-  .logo { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border:1.5px solid var(--ink); border-radius:50%; text-decoration:none; font-family:"Libre Caslon Display",serif; font-size:22px; letter-spacing:0; text-transform:none; line-height:1; transition:background .2s, color .2s; }
-  .logo span { transform:translate(2px,-2px); }
-  .logo em { font-style:italic; color:var(--rust); transform:translate(-1px,3px); }
-  .logo:hover { background:var(--ink); color:var(--paper); }
-  .logo:hover em { color:var(--paper); }
+  /* campus crew list */
+  .crew { list-style:none; }
+  .crew li { display:grid; grid-template-columns:40px 1fr; gap:14px; padding:16px 0; border-top:1px solid var(--rule); }
+  .crew li:last-child { border-bottom:1px solid var(--rule); }
+  .crew .no { font-family:"Work Sans",sans-serif; font-size:12px; letter-spacing:.1em; color:var(--rust); padding-top:9px; }
+  .crew h3 { font-family:"Libre Caslon Display",serif; font-weight:400; font-size:28px; line-height:1.1; }
+  .crew .role { font-style:italic; color:var(--rust); margin-top:4px; }
+  .crew .role span { font-family:"Work Sans",sans-serif; font-style:normal; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); margin-left:8px; }
+  .crew .what { font-size:16px; margin-top:4px; }
+  .mast .home { text-decoration:none; }
+  .mast .home:hover { color:var(--rust); }
 
   /* cover */
   .cover { display:grid; grid-template-columns:8fr 4fr; gap:48px; padding:56px 0 40px; border-bottom:1px solid var(--rule); }
@@ -98,7 +104,7 @@
   /* sign-off */
   .end { padding:64px 0 80px; display:grid; grid-template-columns:7fr 5fr; gap:40px; align-items:end; }
   .end h2 { font-family:"Libre Caslon Display",serif; font-weight:400; font-size:88px; line-height:.95; }
-  .end h2 em { color:var(--rust); }
+  .end h2 em { color:var(--rust); font-style:normal; }
   .end .links a { display:block; font-family:"Work Sans",sans-serif; font-size:15px; padding:12px 0; border-top:1px solid var(--rule); text-decoration:none; }
   .end .links a:last-child { border-bottom:1px solid var(--rule); }
   .end .links a:hover { color:var(--rust); }
@@ -124,7 +130,7 @@
 <div class="wrap">
 
   <header class="mast">
-    <a href="#" class="logo" aria-label="Jennifer Han, back to top"><span>J</span><em>H</em></a>
+    <a href="#" class="home">Jennifer Han · Chemical &amp; Biomolecular Engineering</a>
     <nav><a href="#work">Work</a><a href="#wins">Recognition</a><a href="#kit">Toolkit</a><a href="#hi">Say hi</a></nav>
   </header>
 
@@ -227,13 +233,13 @@
     </div>
     <div>
       <h2>Where you'll find me on campus</h2>
-      <dl>
-        <dt>ChemE Car</dt><dd>Car Team, 2026 – now. Prototyping a chemically powered car in AutoCAD and SolidWorks.</dd>
-        <dt>Women in STEM</dt><dd>College Representative, 2025 – now</dd>
-        <dt>AIChE</dt><dd>Member, 2025 – now</dd>
-        <dt>SWE</dt><dd>Member, 2025 – now</dd>
-        <dt>Eclipse</dt><dd>Chemicals Team, 2025 – 26. Fuel development for rocket launches.</dd>
-      </dl>
+      <ol class="crew">
+        <li><span class="no">01</span><div><h3>ChemE Car</h3><p class="role">Car Team <span>2026 – now</span></p><p class="what">Prototyping a chemically powered car in AutoCAD and SolidWorks.</p></div></li>
+        <li><span class="no">02</span><div><h3>Women in STEM</h3><p class="role">College Representative <span>2025 – now</span></p></div></li>
+        <li><span class="no">03</span><div><h3>AIChE</h3><p class="role">Member <span>2025 – now</span></p></div></li>
+        <li><span class="no">04</span><div><h3>SWE</h3><p class="role">Member <span>2025 – now</span></p></div></li>
+        <li><span class="no">05</span><div><h3>Eclipse</h3><p class="role">Chemicals Team <span>2025 – 26</span></p><p class="what">Fuel development for rocket launches.</p></div></li>
+      </ol>
     </div>
   </section>
 
