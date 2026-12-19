@@ -132,3 +132,14 @@ li::marker { color: var(--accent); }
 @media (max-width: 680px) {
   .headshot .badge { width: 72px; height: 72px; left: auto; right: -22px; bottom: -16px; }
 }
+
+/* Photos next to content */
+.lede-photo { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; }
+.photo { flex-shrink: 0; width: 220px; }
+.photo img { width: 100%; display: block; border: 1px solid var(--line); }
+.photo a { text-decoration: none; }
+.photo figcaption { font-family: "Karla", sans-serif; font-size: 0.8rem; color: var(--soft); margin-top: 8px; }
+@media (max-width: 680px) {
+  .lede-photo { flex-direction: column; gap: 20px; }
+  .photo { width: 100%; max-width: 320px; }
+}
