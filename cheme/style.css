@@ -170,3 +170,4 @@ li::marker { color: var(--accent); }
 .flip-back img { object-position: center 30%; }
 .flip-badge { background: #f7f0e1; }
 .flip-badge img { object-fit: contain; }
+.flip-sasol img { object-position: center 35%; }
