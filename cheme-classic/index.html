@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · Jennifer Han</title>
+  <meta name="description" content="Jennifer Han, Chemical and Biomolecular Engineering student at Rice University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+  <!-- ===== TABS (the same on every page) ===== -->
+  <header class="top">
+    <a href="index.html" class="name">Jennifer Han</a>
+    <nav class="tabs">
+      <a href="index.html" class="active" aria-current="page">About</a>
+      <a href="research.html">Research</a>
+      <a href="experience.html">Experience</a>
+      <a href="involvement.html">Involvement</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div class="intro-text">
+        <h1>Jennifer Han</h1>
+        <p class="role">Chemical &amp; Biomolecular Engineering · Rice University · Class of 2029</p>
+        <p class="bio">
+          I enjoy exploring how everyday products are made, especially how to make them cleaner
+          and less wasteful. I'm a second-year Chemical &amp; Biomolecular Engineering student at Rice,
+          and I want to keep doing R&amp;D in consumer products, the everyday things people pick up
+          off the shelf. I'm especially drawn to cosmetics, fragrance, and brewing.
+        </p>
+        <p class="open">Open to conversations, opportunities, and internships.</p>
+        <p class="links">
+          <a href="mailto:collegejenniferhan@gmail.com">Email me</a>
+          <a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <a href="resume.html">Resume (PDF)</a>
+        </p>
+      </div>
+      <!-- ===== HEADSHOT =====
+           Upload your photo into the cheme folder and name it exactly: headshot.jpg
+           It will show up here automatically. -->
+      <figure class="headshot">
+        <img src="headshot.jpg" alt="Headshot of Jennifer Han" onerror="this.remove()">
+        <figcaption>headshot</figcaption>
+      </figure>
+    </section>
+
+    <section class="now">
+      <p><span class="label">Currently</span>
+        <!-- Update these lines whenever you like -->
+        characterizing citrus-based microemulsions in the Biswal Lab, CADing for ChemE Car,
+        and getting excited for an R&amp;D internship at J.M. Smucker in Summer 2027.</p>
+      <p><span class="label">Outside the lab</span>
+        reading <em>The Working Poor</em>, trying new coffees, or out on a run.</p>
+    </section>
+
+    <section class="block">
+      <h2>Education</h2>
+      <div class="entries">
+      <article class="entry">
+        <div class="entry-top">
+          <h3>Rice University</h3>
+          <span class="when">2025 – 2029</span>
+        </div>
+        <p class="where">B.S. Chemical &amp; Biomolecular Engineering · George R. Brown School of Engineering · GPA 3.64</p>
+        <p class="aside">Coursework: Honors Organic Chemistry, Chemical Engineering Fundamentals, Differential Equations, Multivariable Calculus, General Chemistry I &amp; II, Applied Engineering Programming &amp; Computation, AP Statistics</p>
+      </article>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Highlights</h2>
+      <div class="entries">
+        <!-- Highlight flip cards: hover (or tap on a phone) to flip.
+             To change a photo, swap the img src. Photos live in the photos/ folder. -->
+        <div class="flips">
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p><strong>First Place</strong>, Fuels, Petrochem &amp; Energy Division, <strong>2026 AIChE Annual Student Conference</strong></p><span class="flip-hint" aria-hidden="true"><span class="hint-hover">hover me ↻</span><span class="hint-tap">tap me ↻</span></span></div>
+              <div class="flip-back"><img src="photos/aiche-poster.jpg" alt="Jennifer standing next to her research poster at the AIChE Annual Student Conference"></div>
+            </div>
+          </div>
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p><strong>Best Overall Poster</strong>, 2026 Rice Summer Undergraduate Symposium, out of 150+ presenters</p><span class="flip-hint" aria-hidden="true"><span class="hint-hover">hover me ↻</span><span class="hint-tap">tap me ↻</span></span></div>
+              <div class="flip-back"><img src="photos/rice-symposium-poster.jpg" alt="Jennifer with her poster at the Rice Summer Undergraduate Research Symposium"></div>
+            </div>
+          </div>
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p>Incoming R&amp;D intern at <strong>J.M. Smucker</strong>, Summer 2027</p><span class="flip-hint" aria-hidden="true"><span class="hint-hover">hover me ↻</span><span class="hint-tap">tap me ↻</span></span></div>
+              <div class="flip-back flip-badge"><img src="smucker-badge.jpg" alt="Spending my summer with Smucker, The J.M. Smucker Co."></div>
+            </div>
+          </div>
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p>Externships with <strong>Procter &amp; Gamble</strong> (group lead) and <strong>Sasol Chemicals</strong></p><span class="flip-hint" aria-hidden="true"><span class="hint-hover">hover me ↻</span><span class="hint-tap">tap me ↻</span></span></div>
+              <div class="flip-back flip-sasol"><img src="photos/sasol.jpg" alt="Jennifer and fellow externs with their host in the Sasol lobby"></div>
+            </div>
+          </div>
+        </div>
+        <p class="more"><a href="research.html">See my research →</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page foot">
+    <p>Let's chat! The best way to reach me is <a href="mailto:collegejenniferhan@gmail.com">email</a>
+      or <a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </footer>
+</body>
+</html>
