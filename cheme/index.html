@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Karla:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <!-- ===== TABS (the same on every page) ===== -->
@@ -80,12 +80,34 @@
     <section class="block">
       <h2>Highlights</h2>
       <div class="entries">
-        <ul class="plain">
-          <li><strong>First Place</strong>, Fuels, Petrochem &amp; Energy Division, <strong>2026 AIChE Annual Student Conference</strong></li>
-          <li><strong>Best Overall Poster</strong>, 2026 Rice Summer Undergraduate Symposium, out of 150+ presenters</li>
-          <li>Incoming R&amp;D intern at <strong>J.M. Smucker</strong>, Summer 2027</li>
-          <li>Externships with <strong>Procter &amp; Gamble</strong> (group lead) and <strong>Sasol Chemicals</strong></li>
-        </ul>
+        <!-- Highlight flip cards: hover (or tap on a phone) to flip.
+             To change a photo, swap the img src. Photos live in the photos/ folder. -->
+        <div class="flips">
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p><strong>First Place</strong>, Fuels, Petrochem &amp; Energy Division, <strong>2026 AIChE Annual Student Conference</strong></p><span class="flip-hint" aria-hidden="true">↻</span></div>
+              <div class="flip-back"><img src="photos/aiche-poster.jpg" alt="Jennifer standing next to her research poster at the AIChE Annual Student Conference"></div>
+            </div>
+          </div>
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p><strong>Best Overall Poster</strong>, 2026 Rice Summer Undergraduate Symposium, out of 150+ presenters</p><span class="flip-hint" aria-hidden="true">↻</span></div>
+              <div class="flip-back"><img src="photos/rice-symposium-poster.jpg" alt="Jennifer with her poster at the Rice Summer Undergraduate Research Symposium"></div>
+            </div>
+          </div>
+          <div class="flip" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p>Incoming R&amp;D intern at <strong>J.M. Smucker</strong>, Summer 2027</p><span class="flip-hint" aria-hidden="true">↻</span></div>
+              <div class="flip-back flip-badge"><img src="smucker-badge.jpg" alt="Spending my summer with Smucker, The J.M. Smucker Co."></div>
+            </div>
+          </div>
+          <div class="flip flip-text" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front"><p>Externships with <strong>Procter &amp; Gamble</strong> (group lead) and <strong>Sasol Chemicals</strong></p><span class="flip-hint" aria-hidden="true">↻</span></div>
+              <div class="flip-back"><p>Led a group in P&amp;G's process engineering externship, and toured Sasol's chemical manufacturing operations with their VP of R&amp;D.</p></div>
+            </div>
+          </div>
+        </div>
         <p class="more"><a href="research.html">See my research →</a></p>
       </div>
     </section>
