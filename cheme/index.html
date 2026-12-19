@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jennifer Han · Chemical &amp; Biomolecular Engineering</title>
 <meta name="description" content="Jennifer Han, Chemical and Biomolecular Engineering student at Rice University.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23f3efe6%22 stroke=%22%231c1a17%22 stroke-width=%223%22/%3E%3Ctext x=%2214%22 y=%2240%22 font-family=%22Georgia,serif%22 font-size=%2226%22 fill=%22%231c1a17%22%3EJ%3C/text%3E%3Ctext x=%2228%22 y=%2245%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2226%22 fill=%22%23a24b2a%22%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -21,16 +22,25 @@
   .mast { display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-bottom:2px solid var(--rule); font-family:"Work Sans",sans-serif; font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
   .mast nav a { margin-left:22px; text-decoration:none; }
   .mast nav a:hover { color:var(--rust); }
+  /* JH monogram */
+  .logo { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border:1.5px solid var(--ink); border-radius:50%; text-decoration:none; font-family:"Libre Caslon Display",serif; font-size:22px; letter-spacing:0; text-transform:none; line-height:1; transition:background .2s, color .2s; }
+  .logo span { transform:translate(2px,-2px); }
+  .logo em { font-style:italic; color:var(--rust); transform:translate(-1px,3px); }
+  .logo:hover { background:var(--ink); color:var(--paper); }
+  .logo:hover em { color:var(--paper); }
 
   /* cover */
-  .cover { display:grid; grid-template-columns:7fr 5fr; gap:48px; padding:56px 0 40px; border-bottom:1px solid var(--rule); }
+  .cover { display:grid; grid-template-columns:8fr 4fr; gap:48px; padding:56px 0 40px; border-bottom:1px solid var(--rule); }
   .kicker { font-family:"Work Sans",sans-serif; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--rust); }
   h1 { font-family:"Libre Caslon Display", serif; font-weight:400; font-size:118px; line-height:.88; letter-spacing:-.02em; margin:14px 0 26px; }
   h1 em { font-style:italic; }
   .deck { font-size:25px; line-height:1.35; max-width:21em; }
   .byline { margin-top:28px; font-family:"Work Sans",sans-serif; font-size:13px; color:var(--soft); }
   .byline b { color:var(--ink); font-weight:500; }
-  .cover figure img { width:100%; aspect-ratio:4/5; object-fit:cover; display:block; filter:saturate(.9); }
+  /* photo stretches to exactly the height of the text beside it */
+  .cover figure { position:relative; min-height:300px; }
+  .cover figure img { position:absolute; top:0; left:0; width:100%; height:calc(100% - 26px); object-fit:cover; object-position:center 30%; display:block; filter:saturate(.9); }
+  .cover figure figcaption { position:absolute; left:0; bottom:0; margin:0; }
   figcaption { font-family:"Work Sans",sans-serif; font-size:12px; color:var(--soft); margin-top:8px; }
   figcaption b { color:var(--ink); font-weight:500; }
 
@@ -99,6 +109,7 @@
     .wrap { padding:0 20px; }
     h1 { font-size:64px; }
     .cover, .story, .index, .band, .two, .end { grid-template-columns:1fr; gap:28px; }
+    .cover figure { min-height:420px; }
     .strip { grid-template-columns:1fr; }
     .strip div + div { border-left:0; border-top:1px solid var(--rule); padding-left:0; }
     .win { grid-template-columns:60px 1fr; }
@@ -113,7 +124,7 @@
 <div class="wrap">
 
   <header class="mast">
-    <span>Jennifer Han · Chemical &amp; Biomolecular Engineering</span>
+    <a href="#" class="logo" aria-label="Jennifer Han, back to top"><span>J</span><em>H</em></a>
     <nav><a href="#work">Work</a><a href="#wins">Recognition</a><a href="#kit">Toolkit</a><a href="#hi">Say hi</a></nav>
   </header>
 
