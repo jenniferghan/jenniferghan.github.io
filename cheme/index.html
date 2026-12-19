@@ -32,6 +32,17 @@
   .crew .role { font-style:italic; color:var(--rust); margin-top:4px; }
   .crew .role span { font-family:"Work Sans",sans-serif; font-style:normal; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); margin-left:8px; }
   .crew .what { font-size:16px; margin-top:4px; }
+  .mast nav { display:flex; align-items:center; }
+  .hi { position:relative; margin-left:22px; }
+  .hi summary { list-style:none; cursor:pointer; white-space:nowrap; }
+  .hi summary::-webkit-details-marker { display:none; }
+  .hi summary:hover, .hi[open] summary { color:var(--rust); }
+  .hi summary span { display:inline-block; transition:transform .2s; }
+  .hi[open] summary span { transform:rotate(180deg); }
+  .hi .menu { position:absolute; right:0; top:calc(100% + 12px); background:var(--paper); border:1.5px solid var(--ink); min-width:150px; z-index:30; }
+  .hi .menu a { display:block; margin:0; padding:12px 16px; text-decoration:none; }
+  .hi .menu a + a { border-top:1px solid var(--ink); }
+  .hi .menu a:hover { background:var(--ink); color:var(--paper); }
   .mast .home { text-decoration:none; }
   .mast .home:hover { color:var(--rust); }
 
@@ -122,7 +133,8 @@
     .win img { grid-column:1 / -1; }
     .win h3 { font-size:28px; }
     .end h2 { font-size:56px; }
-    .mast nav { display:none; }
+    .mast nav > a { display:none; }
+    .mast .home { font-size:10px; }
   }
 </style>
 </head>
@@ -131,7 +143,7 @@
 
   <header class="mast">
     <a href="#" class="home">Jennifer Han · Chemical &amp; Biomolecular Engineering</a>
-    <nav><a href="#work">Work</a><a href="#wins">Recognition</a><a href="#kit">Toolkit</a><a href="#hi">Say hi</a></nav>
+    <nav><a href="#work">Work</a><a href="#wins">Recognition</a><a href="#kit">Toolkit</a><details class="hi"><summary>Say hi <span aria-hidden="true">▾</span></summary><div class="menu"><a href="mailto:collegejenniferhan@gmail.com">Email</a><a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener">LinkedIn</a></div></details></nav>
   </header>
 
   <!-- COVER -->
@@ -255,5 +267,11 @@
   <footer class="fine"><span>Jennifer Han</span><span>Houston, TX</span></footer>
 
 </div>
+<script>
+  document.addEventListener('click', function (e) {
+    var hi = document.querySelector('.hi');
+    if (hi && hi.open && !hi.contains(e.target)) hi.open = false;
+  });
+</script>
 </body>
 </html>
