@@ -19,7 +19,7 @@
   .wrap { max-width:1180px; margin:0 auto; padding:0 40px; }
 
   /* masthead */
-  html { scroll-padding-top:70px; }
+  html { scroll-padding-top:70px; scroll-behavior:smooth; }
   .mast { position:sticky; top:0; z-index:20; background:var(--paper); display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-bottom:2px solid var(--rule); font-family:"Work Sans",sans-serif; font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
   .mast nav a { margin-left:22px; text-decoration:none; }
   .mast nav a:hover { color:var(--rust); }
@@ -267,6 +267,18 @@
 
 </div>
 <script>
+  // In-page links scroll smoothly without adding "#section" to the address bar
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var id = link.getAttribute('href').slice(1);
+      var target = id ? document.getElementById(id) : null;
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+      else window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+
   document.addEventListener('click', function (e) {
     var hi = document.querySelector('.hi');
     if (hi && hi.open && !hi.contains(e.target)) hi.open = false;
