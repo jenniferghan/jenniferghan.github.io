@@ -167,3 +167,24 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .marquee:hover .track { animation-play-state: paused; }
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee .track { animation: none; } }
+
+/* Instagram post cards (look like a post in the app) */
+.ig-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+.ig-card { width: 320px; background: #fff; border: 1px solid #e6dcd8; border-radius: 14px; overflow: hidden; color: #262626; text-decoration: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; box-shadow: 0 18px 30px -22px rgba(79, 63, 61, .6); transition: transform .2s; }
+.ig-card:hover { transform: translateY(-4px); }
+.ig-head { display: flex; align-items: center; gap: 10px; padding: 10px 12px; }
+.ig-avatar { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; padding: 2px; background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7); }
+.ig-head b { font-weight: 600; }
+.ig-more { margin-left: auto; letter-spacing: 1px; font-size: 10px; }
+.ig-media { position: relative; aspect-ratio: 4 / 5; background: #eee; }
+.ig-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ig-count { position: absolute; top: 10px; right: 10px; padding: 3px 8px; border-radius: 12px; background: rgba(38, 38, 38, .7); color: #fff; font-size: 11px; }
+.ig-actions { display: flex; align-items: center; gap: 14px; padding: 10px 12px 4px; position: relative; }
+.ig-actions svg { width: 24px; height: 24px; fill: none; stroke: #262626; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.ig-actions .ig-save { margin-left: auto; }
+.ig-dots { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 4px; }
+.ig-dots i { width: 6px; height: 6px; border-radius: 50%; background: #c7c7c7; }
+.ig-dots i.on { background: #0095f6; }
+.ig-cap { margin: 4px 12px 14px; color: #737373; }
+.ig-cap b { color: #262626; font-weight: 600; margin-right: 4px; }
+@media (max-width: 720px) { .ig-card { width: 100%; max-width: 340px; } }
