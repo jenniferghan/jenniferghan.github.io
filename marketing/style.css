@@ -150,7 +150,7 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
 .portfolio { padding: 90px 6vw 110px; max-width: 1150px; margin: 0 auto; text-align: center; min-height: 60vh; }
 .portfolio h2 { margin-bottom: 12px; }
 .portfolio .sub { color: var(--muted); margin-bottom: 44px; }
-.reels { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: 28px; }
+.reels { display: grid; grid-template-columns: repeat(4, minmax(0, 260px)); justify-content: center; gap: 28px; }
 .reel { position: relative; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; text-decoration: none; background: linear-gradient(160deg, var(--blush), var(--shell) 70%); padding: 22px; text-align: left; transition: transform .25s; }
 .reel.alt { background: linear-gradient(160deg, var(--rose), var(--blush) 75%); }
 .reel:hover { transform: translateY(-5px); }
