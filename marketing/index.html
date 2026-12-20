@@ -17,15 +17,17 @@
   <header class="top">
     <a href="#" class="logo">jen<em>han</em></a>
     <nav>
+      <a href="#" data-go="home">home</a>
       <a href="#about">about</a>
-      <a href="#experience">the work</a>
+      <a href="#portfolio">my work</a>
+      <a href="#experience">experience</a>
       <a href="#services">hire me</a>
       <a href="#contact" class="pill">say hi ✦</a>
     </nav>
   </header>
 
   <!-- ============ HERO ============ -->
-  <section class="hero">
+  <section class="hero" data-tab="home">
     <div class="hero-text">
       <p class="kicker">content creator <span>✦</span> campus brand ambassador <span>✦</span> social media marketer</p>
       <h1>Hi, I'm Jen.<br>I make the post you <em>stop scrolling</em> for.</h1>
@@ -36,7 +38,7 @@
       </p>
       <p class="open"><span class="dot"></span>Open to brand ambassador roles, on-campus promotion, content creation &amp; UGC.</p>
       <div class="buttons">
-        <a href="#experience" class="btn btn-hot">see the work</a>
+        <a href="#portfolio" class="btn btn-hot">see my work</a>
         <a href="resume.pdf" class="btn btn-line" target="_blank">grab my resume ↗</a>
       </div>
     </div>
@@ -52,7 +54,7 @@
   </section>
 
   <!-- ============ TICKER ============ -->
-  <div class="ticker" aria-hidden="true">
+  <div class="ticker" aria-hidden="true" data-tab="home">
     <div class="ticker-track">
       <span>OLIPOP</span><i>✦</i><span>PhiraHealth</span><i>✦</i><span>Sapneil Tutoring</span><i>✦</i><span>Rice OURI</span><i>✦</i><span>Reels</span><i>✦</i><span>TikTok</span><i>✦</i><span>Stories</span><i>✦</i>
       <span>OLIPOP</span><i>✦</i><span>PhiraHealth</span><i>✦</i><span>Sapneil Tutoring</span><i>✦</i><span>Rice OURI</span><i>✦</i><span>Reels</span><i>✦</i><span>TikTok</span><i>✦</i><span>Stories</span><i>✦</i>
@@ -60,14 +62,14 @@
   </div>
 
   <!-- ============ STATS AS STICKERS ============ -->
-  <section class="stats">
+  <section class="stats" data-tab="home">
     <div class="stat tilt-l"><strong>2,000+</strong><span>OLIPOP cans handed out (my arms remember)</span></div>
     <div class="stat tilt-r yellow"><strong>1,000+</strong><span>students reached on campus</span></div>
     <div class="stat tilt-l mint"><strong>3</strong><span>brands I've made content for</span></div>
   </section>
 
   <!-- ============ ABOUT ============ -->
-  <section id="about" class="about">
+  <section id="about" class="about" data-tab="about">
     <div class="about-text">
       <h2>the <em>tl;dr</em> on me</h2>
       <p>
@@ -95,8 +97,30 @@
     </aside>
   </section>
 
+  <!-- ============ MY WORK (content samples) ============ -->
+  <section id="portfolio" class="portfolio" data-tab="portfolio">
+    <h2>a few things <em>I've made</em></h2>
+    <p class="sub">Tap any piece to see it on Instagram.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/share/FR3QuJ3mZ" target="_blank" rel="noopener">
+        <span class="play">▶</span>
+        <span class="reel-label">Reel</span>
+        <span class="reel-cta">watch on Instagram ↗</span>
+      </a>
+      <a class="reel alt" href="https://www.instagram.com/share/BpCqBgM19g" target="_blank" rel="noopener">
+        <span class="play">▶</span>
+        <span class="reel-label">Reel</span>
+        <span class="reel-cta">watch on Instagram ↗</span>
+      </a>
+      <figure class="reel photo">
+        <img src="work/olipop-story.jpg" alt="Hand holding an OLIPOP cherry cola can in front of pink flowers">
+        <figcaption><span class="reel-label">Story post</span><span class="reel-cta">OLIPOP</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ============ EXPERIENCE ============ -->
-  <section id="experience" class="work">
+  <section id="experience" class="work" data-tab="experience">
     <h2>where I've been <em>posting</em></h2>
     <div class="cards">
       <article class="card pink">
@@ -144,7 +168,7 @@
   </section>
 
   <!-- ============ SERVICES ============ -->
-  <section id="services" class="services">
+  <section id="services" class="services" data-tab="services">
     <h2>what I can do <em>for you</em></h2>
     <div class="offer-row">
       <div class="offer"><span class="num">01</span><h3>UGC content</h3><p>Real-person videos and photos you can post or run as ads: unboxings, reviews, day-in-my-life.</p></div>
@@ -159,7 +183,7 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section id="contact" class="contact">
+  <section id="contact" class="contact" data-tab="contact">
     <p class="note note-contact">looking for a campus ambassador or UGC creator?</p>
     <h2>let's make something <em>scroll-stopping.</em></h2>
     <div class="buttons center">
@@ -176,17 +200,30 @@
   </footer>
 
 <script>
-  // In-page links scroll smoothly without adding "#section" to the address bar
+  // Tabs: each top link shows one part of the page and hides the rest.
+  // The address bar stays as just /marketing (no #section).
+  var panels = document.querySelectorAll('[data-tab]');
+  var navLinks = document.querySelectorAll('.top nav a');
+
+  function show(tab) {
+    panels.forEach(function (el) { el.hidden = el.getAttribute('data-tab') !== tab; });
+    navLinks.forEach(function (a) {
+      var t = a.getAttribute('data-go') || a.getAttribute('href').slice(1) || 'home';
+      a.classList.toggle('active', t === tab);
+    });
+    window.scrollTo(0, 0);
+  }
+
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     link.addEventListener('click', function (e) {
       e.preventDefault();
-      var id = link.getAttribute('href').slice(1);
-      var target = id ? document.getElementById(id) : null;
-      if (target) target.scrollIntoView({ behavior: 'smooth' });
-      else window.scrollTo({ top: 0, behavior: 'smooth' });
+      var tab = link.getAttribute('data-go') || link.getAttribute('href').slice(1) || 'home';
+      show(tab);
     });
   });
+
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  show('home');
 </script>
 </body>
 </html>

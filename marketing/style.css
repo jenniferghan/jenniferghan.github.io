@@ -133,3 +133,36 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
 /* "open to" line in the hero */
 .open { display: inline-flex; align-items: center; gap: 10px; background: var(--shell); border-radius: 999px; padding: 9px 18px; font-size: .92rem; margin-bottom: 30px; }
 .open .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--rose); box-shadow: 0 0 0 4px rgba(201, 123, 132, .25); flex: none; }
+
+/* tabs */
+[hidden] { display: none !important; }
+.top nav a.active:not(.pill) { color: var(--rose); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.top nav a.pill.active { background: var(--ink); color: var(--white) !important; }
+[data-tab] { animation: fadein .35s ease; }
+@keyframes fadein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.about, .services { min-height: 60vh; }
+@media (max-width: 640px) {
+  .top nav { gap: 14px; font-size: .85rem; }
+  .top nav a:not(.pill) { display: inline; }
+}
+
+/* my work: content samples, phone-shaped tiles */
+.portfolio { padding: 90px 6vw 110px; max-width: 1150px; margin: 0 auto; text-align: center; min-height: 60vh; }
+.portfolio h2 { margin-bottom: 12px; }
+.portfolio .sub { color: var(--muted); margin-bottom: 44px; }
+.reels { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: 28px; }
+.reel { position: relative; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; text-decoration: none; background: linear-gradient(160deg, var(--blush), var(--shell) 70%); padding: 22px; text-align: left; transition: transform .25s; }
+.reel.alt { background: linear-gradient(160deg, var(--rose), var(--blush) 75%); }
+.reel:hover { transform: translateY(-5px); }
+.play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background: rgba(253, 250, 247, .9); display: grid; place-items: center; font-size: 1.3rem; color: var(--deep); padding-left: 4px; }
+.reel-label { display: block; font-family: "Instrument Serif", serif; font-size: 1.9rem; line-height: 1; }
+.reel-cta { display: block; font-size: .85rem; margin-top: 6px; }
+.reel.photo { margin: 0; padding: 0; }
+.reel.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reel.photo figcaption { position: relative; padding: 60px 22px 22px; color: var(--white); background: linear-gradient(transparent, rgba(58, 42, 44, .65)); }
+@media (max-width: 900px) { .reels { grid-template-columns: repeat(2, minmax(0, 260px)); } }
+@media (max-width: 640px) {
+  .top { flex-wrap: wrap; gap: 10px; }
+  .top nav { flex-wrap: wrap; row-gap: 6px; }
+  .reels { grid-template-columns: minmax(0, 280px); }
+}
