@@ -215,3 +215,12 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
   .story-nav { top: 180px; }
 }
 .story .phone::before { display: none; }
+
+/* About: connected on campus */
+.campus { background: var(--dust); padding: 70px 5vw 80px; text-align: center; }
+.campus .script { margin-bottom: 18px; }
+.campus-lead { max-width: 44em; margin: 0 auto 36px; font-size: 1.15rem; }
+.campus-points { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 0; margin: 0; }
+.campus-points li { background: var(--paper); border-radius: 999px; padding: 14px 28px; display: flex; flex-direction: column; gap: 4px; min-width: 230px; }
+.campus-points strong { font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; font-weight: 600; color: var(--rose); }
+.campus-points span { font-size: 1rem; color: var(--ink); }
