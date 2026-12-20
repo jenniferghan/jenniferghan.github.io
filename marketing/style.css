@@ -229,3 +229,11 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .place:has(+ .place-sm) { margin-bottom: 6px; }
 .place-sm { font-size: .66rem; letter-spacing: .2em; color: var(--muted); margin-top: 0; }
 .place-sm svg { width: 14px; height: 14px; }
+
+/* "Imagine your brand here" placeholder phone */
+.phone.your-brand { background: var(--paper); border: 2px dashed var(--rose); box-shadow: 0 18px 30px -20px rgba(79, 63, 61, .5); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; padding: 20px; transition: background .2s; }
+.phone.your-brand::before { background: var(--line); }
+.phone-wrap:hover .phone.your-brand { background: #fff; }
+.yb-plus { width: 54px; height: 54px; border-radius: 50%; border: 1.5px solid var(--rose); color: var(--rose); font-size: 30px; line-height: 50px; font-weight: 300; }
+.yb-text { font-family: "Allura", cursive; font-size: 1.7rem; line-height: 1.15; color: var(--rose); }
+.yb-cta { font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .62rem; color: var(--ink); border-bottom: 1px solid var(--rose); padding-bottom: 3px; white-space: nowrap; }
