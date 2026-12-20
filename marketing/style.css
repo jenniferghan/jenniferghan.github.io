@@ -41,8 +41,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round
 .field:hover { background: var(--rose); border-color: var(--rose); color: var(--paper); }
 
 /* ---------- hero ---------- */
-.hero { display: grid; grid-template-columns: 1fr 1.1fr; min-height: calc(100vh - 62px); background: var(--sand); }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.hero { display: grid; grid-template-columns: 1fr 1.1fr; min-height: calc(100vh - 62px); background: var(--sand); align-items: center; }
+.hero-photo { display: grid; place-items: center; padding: 60px 4vw; }
+.hero-photo img { width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border: 8px solid #fff; box-shadow: 0 18px 34px -22px rgba(79, 63, 61, .6); }
 .hero-text { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 60px 6vw; }
 .hero h1 { font-size: clamp(2.8rem, 6vw, 5rem); color: var(--rose); letter-spacing: .12em; margin: 8px 0 18px; }
 .role { font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .28em; font-size: .85rem; }
@@ -137,7 +138,8 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 /* ---------- smaller screens ---------- */
 @media (max-width: 900px) {
   .hero, .about, .contact { grid-template-columns: 1fr; }
-  .hero-photo img { height: 70vh; }
+  .hero-photo { padding: 40px 8vw 0; }
+  .hero-photo img { max-width: 300px; }
   .about .frame { max-width: 340px; margin: 0 auto; }
   .roles, .offers { grid-template-columns: 1fr; }
   .step-row { flex-direction: column; align-items: center; }
