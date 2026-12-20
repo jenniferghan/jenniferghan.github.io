@@ -68,7 +68,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round
 .logo-badge img[src*="sapneil"] { width: 100px; }
 
 /* ---------- numbers ---------- */
-.numbers { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1000px; margin: 0 auto; padding: 60px 5vw 70px; text-align: center; }
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 1150px; margin: 0 auto; padding: 60px 5vw 70px; text-align: center; }
 .numbers div + div { border-left: 1px solid var(--line); }
 .numbers strong { display: block; font-family: "Josefin Sans", sans-serif; font-weight: 300; font-size: 2.6rem; color: var(--rose); letter-spacing: .06em; }
 .numbers span { font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; }
