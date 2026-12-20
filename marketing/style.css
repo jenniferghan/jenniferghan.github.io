@@ -149,3 +149,4 @@ footer { text-align: center; padding: 30px; font-size: 0.85rem; color: var(--mut
 .campaign-card ul { padding-left: 18px; }
 .campaign-card li { font-size: 0.93rem; margin-bottom: 8px; }
 .stats-3 { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 901px) { .campaign-grid.grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 1000px; margin: 0 auto; } }
