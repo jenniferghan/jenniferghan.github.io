@@ -279,3 +279,10 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .ig-item { flex: 0 1 320px; min-width: 0; }
 .ig-item .ig-card { width: 100%; max-width: 320px; }
 @media (max-width: 600px) { .ig-row { flex-wrap: wrap; } .ig-item { flex-basis: 100%; } }
+
+/* OLIPOP mentions link to their Instagram */
+a.badge { text-decoration: none; cursor: pointer; }
+a.brand-link { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; transition: color .2s; }
+a.brand-link:hover { color: var(--rose); border-bottom-style: solid; }
+.roles h3 a.brand-link { border-bottom: none; }
+.roles h3 a.brand-link:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
