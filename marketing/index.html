@@ -413,6 +413,8 @@
     <span>Houston, TX</span>
   </footer>
 
+<button class="scroll-hint" type="button" aria-label="Scroll down"><span>scroll</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+
 <script>
   // Tabs: each top link shows one part of the page and hides the rest.
   // The address bar stays as just /marketing (no #section).
@@ -475,6 +477,16 @@
     box.addEventListener('mouseenter', function () { clearInterval(timer); });
     box.addEventListener('mouseleave', restart);
     render(); restart();
+  })();
+  // Scroll hint: a bobbing arrow on first load that disappears once the visitor scrolls.
+  (function () {
+    var hint = document.querySelector('.scroll-hint');
+    if (!hint) return;
+    function hide() {
+      if (window.scrollY > 40) { hint.classList.add('gone'); window.removeEventListener('scroll', hide); }
+    }
+    window.addEventListener('scroll', hide, { passive: true });
+    hint.addEventListener('click', function () { window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'smooth' }); });
   })();
 </script>
 </body>
