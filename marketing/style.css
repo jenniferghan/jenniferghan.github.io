@@ -226,3 +226,6 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .campus-points span { font-size: 1rem; color: var(--ink); }
 .campus-also { margin-top: 30px; font-size: 1.05rem; }
 .campus-also span { font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .2em; font-size: .72rem; color: var(--rose); margin-right: 10px; }
+.place:has(+ .place-sm) { margin-bottom: 6px; }
+.place-sm { font-size: .66rem; letter-spacing: .2em; color: var(--muted); margin-top: 0; }
+.place-sm svg { width: 14px; height: 14px; }
