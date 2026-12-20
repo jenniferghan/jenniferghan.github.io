@@ -41,8 +41,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round
 .field:hover { background: var(--rose); border-color: var(--rose); color: var(--paper); }
 
 /* ---------- hero ---------- */
-.hero { display: grid; grid-template-columns: 1fr 1.1fr; min-height: calc(100vh - 62px); background: var(--sand); align-items: center; }
-.hero-photo { display: grid; place-items: center; padding: 60px 4vw; }
+.hero { display: grid; grid-template-columns: 1fr 1.1fr; background: var(--sand); align-items: center; }
+.hero-photo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 50px 4vw; }
 .hero-photo img { width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border: 8px solid #fff; box-shadow: 0 18px 34px -22px rgba(79, 63, 61, .6); }
 .hero-text { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 60px 6vw; }
 .hero h1 { font-size: clamp(2.8rem, 6vw, 5rem); color: var(--rose); letter-spacing: .12em; margin: 8px 0 18px; }
@@ -253,3 +253,5 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .ig-item { display: flex; flex-direction: column; align-items: center; }
 .ig-item .cap { display: block; margin-top: 12px; font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .66rem; }
 .ig-row { align-items: flex-start; }
+.niche-pills { list-style: none; padding: 0; margin: 0; max-width: 440px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.niche-pills li { border: 1px solid var(--rose); border-radius: 999px; padding: 6px 14px; font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .12em; font-size: .62rem; color: var(--rose); background: rgba(255,255,255,.7); }
