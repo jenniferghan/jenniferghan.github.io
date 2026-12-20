@@ -204,18 +204,45 @@
       <div class="stories" aria-roledescription="carousel">
         <button class="story-nav prev" type="button" aria-label="Previous story">‹</button>
         <figure class="story" data-i="0">
-          <div class="phone"><div class="story-bars"><i></i><i></i><i></i></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><img src="work/olipop-story.jpg" alt="Hand holding an OLIPOP cherry cola can in front of pink flowers"></div>
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><img src="work/olipop-story.jpg" alt="Hand holding an OLIPOP cherry cola can in front of pink flowers"></div>
           <figcaption>Story post · Cherry Cola</figcaption>
         </figure>
         <figure class="story" data-i="1">
-          <div class="phone"><div class="story-bars"><i></i><i></i><i></i></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><img src="work/olipop-story-2.jpg" alt="Instagram story collage of Jennifer Han in an OLIPOP sweatshirt holding a Ginger Ale can"></div>
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><img src="work/olipop-story-2.jpg" alt="Instagram story collage of Jennifer Han in an OLIPOP sweatshirt holding a Ginger Ale can"></div>
           <figcaption>Story · Campus ambassador</figcaption>
         </figure>
         <figure class="story" data-i="2">
-          <div class="phone"><div class="story-bars"><i></i><i></i><i></i></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><img src="work/olipop-halloween.jpg" alt="Halloween story: OLIPOP Crisp Apple can with a bee-antenna headband"></div>
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><img src="work/olipop-halloween.jpg" alt="Halloween story: OLIPOP Crisp Apple can with a bee-antenna headband"></div>
           <figcaption>Story · Halloween</figcaption>
         </figure>
+        <figure class="story" data-i="3">
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><video src="work/story-4.mp4" poster="work/story-4.jpg" muted loop playsinline preload="metadata" aria-label="Brunch spread with pancakes and avocado toast at Cafe Bastille"></video></div>
+          <figcaption>Story · Brunch spot</figcaption>
+        </figure>
+        <figure class="story" data-i="4">
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><video src="work/story-5.mp4" poster="work/story-5.jpg" muted loop playsinline preload="metadata" aria-label="Tea and brunch on floral plates at Little Hen"></video></div>
+          <figcaption>Story · Tea &amp; brunch</figcaption>
+        </figure>
+        <figure class="story" data-i="5">
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><video src="work/story-6.mp4" poster="work/story-6.jpg" muted loop playsinline preload="metadata" aria-label="Overhead shot of a shared restaurant meal"></video></div>
+          <figcaption>Story · Restaurant feature</figcaption>
+        </figure>
+        <figure class="story" data-i="6">
+          <div class="phone"><div class="story-bars"></div><div class="story-user"><img src="work/avatar.jpg" alt="">jenniferhgrace</div><video src="work/story-7.mp4" poster="work/story-7.jpg" muted loop playsinline preload="metadata" aria-label="Inside a café in Philadelphia"></video></div>
+          <figcaption>Story · Café in Philly</figcaption>
+        </figure>
         <button class="story-nav next" type="button" aria-label="Next story">›</button>
+      </div>
+    </div>
+
+    <div class="group wide">
+      <h3>Event content</h3>
+      <div class="ig-row">
+        <a class="ig-card" href="https://www.instagram.com/share/ELV2NQIdu" target="_blank" rel="noopener">
+          <div class="ig-head"><img class="ig-avatar" src="work/avatar.jpg" alt=""><b>jenniferhgrace</b><span class="ig-loc">Lollapalooza</span><span class="ig-more">•••</span></div>
+          <div class="ig-media ig-event"><span class="ev-kicker">Event content</span><span class="ev-title">Lollapalooza</span><span class="ev-cta">Watch on Instagram ↗</span></div>
+          <p class="ig-cap"><b>jenniferhgrace</b> Festival content, filmed &amp; edited on-site</p>
+        </a>
       </div>
     </div>
 
@@ -342,6 +369,7 @@
     <div class="offers">
       <div><h3>UGC content</h3><p>Real-person videos and photos you can post or run as ads.</p></div>
       <div><h3>Brand ambassador</h3><p>Online and on-campus promotion, events, tabling, and honest feedback.</p></div>
+      <div><h3>Event content</h3><p>On-site photos, Reels, and Stories that capture the energy of launches, pop-ups, and campus events.</p></div>
       <div><h3>Social media</h3><p>Planning, filming, editing, captions, and posting across Instagram and TikTok.</p></div>
     </div>
   </section>
@@ -398,6 +426,10 @@
     var box = document.querySelector('.stories');
     if (!box) return;
     var items = box.querySelectorAll('.story'), n = items.length, cur = 0, timer;
+    items.forEach(function (el) {
+      var bars = el.querySelector('.story-bars');
+      for (var k = 0; k < n; k++) bars.appendChild(document.createElement('i'));
+    });
     function render() {
       items.forEach(function (el, i) {
         var d = (i - cur + n) % n;
@@ -405,6 +437,8 @@
         el.querySelectorAll('.story-bars i').forEach(function (bar, j) {
           bar.className = j < i ? 'done' : j === i ? 'now' : '';
         });
+        var v = el.querySelector('video');
+        if (v) { if (d === 0) { v.currentTime = 0; v.play().catch(function () {}); } else v.pause(); }
       });
     }
     function go(step) { cur = (cur + step + n) % n; render(); restart(); }
