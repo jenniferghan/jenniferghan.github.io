@@ -142,7 +142,14 @@
     <h2>UGC examples</h2>
     <p class="work-sub">A content style that feels natural and relatable.</p>
 
-    <div class="groups">
+    <div class="work-jump" role="navigation" aria-label="Jump to a type of content">
+      <button type="button" data-jump="w-tiktoks">TikToks</button>
+      <button type="button" data-jump="w-stories">IG stories</button>
+      <button type="button" data-jump="w-posts">IG posts</button>
+      <button type="button" data-jump="w-inperson">In-person promotion</button>
+    </div>
+
+    <div class="groups" id="w-tiktoks">
       <div class="group">
         <h3>Fashion &amp; beauty</h3>
         <div class="phones">
@@ -206,7 +213,7 @@
       </div>
     </div>
 
-    <div class="group wide">
+    <div class="group wide" id="w-stories">
       <h3>Story</h3>
       <div class="stories" aria-roledescription="carousel">
         <button class="story-nav prev" type="button" aria-label="Previous story">‹</button>
@@ -242,7 +249,7 @@
       </div>
     </div>
 
-    <div class="group wide">
+    <div class="group wide" id="w-posts">
       <h3>Instagram posts</h3>
       <div class="ig-row">
         <div class="ig-item">
@@ -291,6 +298,20 @@
           <span class="cap">Festival content</span>
         </div>
       </div>
+    </div>
+
+    <div class="group wide" id="w-inperson">
+      <h3>In-person promotion</h3>
+      <p class="inperson-lead">Getting a brand into students' hands, face to face, at Rice.</p>
+      <div class="inperson">
+        <div><strong>2,000+</strong><span>OLIPOP cans handed out</span></div>
+        <div><strong>1,000+</strong><span>students reached in person</span></div>
+      </div>
+      <ul class="inperson-list">
+        <li><b>Campus tabling</b>High-traffic sampling tables that start real conversations about the product.</li>
+        <li><b>Residential college events</b>Bringing the brand into college commons and study breaks, where students already gather.</li>
+        <li><b>Promotional events</b>Pop-ups and themed activations that turn a quick sample into a memorable moment.</li>
+      </ul>
     </div>
   </section>
 
@@ -438,6 +459,15 @@
   });
 
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  // My Work jump buttons: scroll to that kind of content (URL stays clean).
+  document.querySelectorAll('[data-jump]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = document.getElementById(b.getAttribute('data-jump'));
+      var bar = document.querySelector('.top');
+      var y = t.getBoundingClientRect().top + window.scrollY - (bar ? bar.offsetHeight : 0) - 16;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    });
+  });
   show('home');
   // Story carousel: the current story sits in front; the ones before and after
   // peek out behind it, smaller and faded. It moves on by itself like IG stories.
