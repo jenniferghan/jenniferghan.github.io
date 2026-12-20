@@ -270,11 +270,6 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 
 /* In-person promotion */
 .inperson-lead { font-style: italic; color: var(--rose); margin: -6px 0 24px; }
-.inperson { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 28px; }
-.inperson div { background: var(--paper); border-radius: 4px; padding: 20px 34px; min-width: 220px; }
-.inperson strong { display: block; font-family: "Josefin Sans", sans-serif; font-weight: 300; font-size: 2.4rem; color: var(--rose); letter-spacing: .06em; }
-.inperson span { font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; }
-.inperson-list { list-style: none; padding: 0; margin: 0 auto; max-width: 900px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: center; }
-.inperson-list li { background: var(--paper); border-radius: 4px; padding: 22px 20px; font-size: 1.02rem; line-height: 1.45; }
-.inperson-list b { display: block; color: var(--rose); font-weight: 600; margin-bottom: 6px; font-size: 1.1rem; }
-@media (max-width: 720px) { .inperson-list { grid-template-columns: 1fr; } }
+.ip-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 900px; margin: 0 auto; }
+.ip-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; display: block; background: var(--dust); }
+@media (max-width: 600px) { .ip-gallery { grid-template-columns: repeat(2, 1fr); gap: 8px; } }
