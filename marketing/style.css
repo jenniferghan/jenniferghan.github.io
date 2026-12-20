@@ -152,3 +152,5 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
   .phone-wrap { width: 170px; }
   .badge { width: 104px; height: 104px; }
 }
+
+.work-sub { text-align: center; font-style: italic; color: var(--rose); font-size: 1.25rem; margin: -18px auto 40px; }
