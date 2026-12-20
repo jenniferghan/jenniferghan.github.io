@@ -1,191 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jen Han | Content Creator, Brand Ambassador &amp; Social Media Marketer</title>
-  <meta name="description" content="Jen Han: UGC content creator, brand ambassador and social media marketer. See my work, brands, and services.">
-
-  <!-- Fonts from Google Fonts: a classy serif for headings, a clean sans for body text -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jen Han | Content Creator, Brand Ambassador &amp; Social Media Marketer</title>
+<meta name="description" content="Jen Han: content creator, campus brand ambassador and social media marketer at Rice University.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23ff5a36%22/%3E%3Ctext x=%2232%22 y=%2243%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2232%22 fill=%22%23fff6ec%22%3Ej%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
-  <!-- ============ NAVIGATION BAR (top of the page) ============ -->
-  <header class="nav">
-    <a href="#" class="logo">Jen Han</a>
+  <!-- ============ TOP BAR ============ -->
+  <header class="top">
+    <a href="#" class="logo">jen<em>han</em></a>
     <nav>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#services">Services</a>
-      <a href="#contact" class="nav-btn">Work With Me</a>
+      <a href="#about">about</a>
+      <a href="#experience">the work</a>
+      <a href="#services">hire me</a>
+      <a href="#contact" class="pill">say hi ✦</a>
     </nav>
   </header>
 
-  <!-- ============ HERO (the big intro section) ============ -->
-  <section id="home" class="hero">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
     <div class="hero-text">
-      <p class="eyebrow">Content Creator · Campus Brand Ambassador · Social Media Marketer</p>
-      <h1>Hi, I'm <span class="script">Jen</span> &mdash;<br>I create content people actually stop scrolling for.</h1>
+      <p class="kicker">content creator <span>✦</span> campus brand ambassador <span>✦</span> social media marketer</p>
+      <h1>Hi, I'm Jen.<br>I make the post you <em>stop scrolling</em> for.</h1>
       <p class="lead">
-        I'm a Rice University student who brings brands to campus and makes short-form content
-        that reaches new audiences, from OLIPOP tabling events to Reels for PhiraHealth.
+        Rice University student by day, Reel editor by night. I bring brands to campus
+        and make short-form content that actually finds its people, from OLIPOP tabling
+        events to Reels for PhiraHealth.
       </p>
-      <div class="hero-buttons">
-        <a href="#experience" class="btn btn-primary">See My Experience</a>
-        <a href="resume.pdf" class="btn btn-outline" target="_blank">View My Resume</a>
+      <div class="buttons">
+        <a href="#experience" class="btn btn-hot">see the work</a>
+        <a href="resume.pdf" class="btn btn-line" target="_blank">grab my resume ↗</a>
       </div>
     </div>
+
     <div class="hero-photo">
-      <img src="photo.jpg" alt="Photo of Jen Han" onerror="this.style.display='none'">
-      
+      <div class="polaroid">
+        <img src="photo.jpg" alt="Jen Han smiling under string lights by the water">
+        <p class="caption">golden hour, always</p>
+      </div>
+      <span class="sticker s-hi">hi!!</span>
+      <span class="sticker s-rice">Rice '29</span>
+      <span class="note">that's me →</span>
     </div>
   </section>
 
-  <!-- ============ QUICK STATS STRIP ============ -->
-  <section class="stats stats-3">
-    <div><strong>2,000+</strong><span>OLIPOP cans handed out</span></div>
-    <div><strong>1,000+</strong><span>Students reached on campus</span></div>
-    <div><strong>3</strong><span>Brands I've created content for</span></div>
+  <!-- ============ TICKER ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>OLIPOP</span><i>✦</i><span>PhiraHealth</span><i>✦</i><span>Sapneil Tutoring</span><i>✦</i><span>Rice OURI</span><i>✦</i><span>Reels</span><i>✦</i><span>TikTok</span><i>✦</i><span>Stories</span><i>✦</i>
+      <span>OLIPOP</span><i>✦</i><span>PhiraHealth</span><i>✦</i><span>Sapneil Tutoring</span><i>✦</i><span>Rice OURI</span><i>✦</i><span>Reels</span><i>✦</i><span>TikTok</span><i>✦</i><span>Stories</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ STATS AS STICKERS ============ -->
+  <section class="stats">
+    <div class="stat tilt-l"><strong>2,000+</strong><span>OLIPOP cans handed out (my arms remember)</span></div>
+    <div class="stat tilt-r yellow"><strong>1,000+</strong><span>students reached on campus</span></div>
+    <div class="stat tilt-l mint"><strong>3</strong><span>brands I've made content for</span></div>
   </section>
 
   <!-- ============ ABOUT ============ -->
-  <section id="about" class="section about">
-    <h2>About Me</h2>
-    <div class="about-grid">
-      <div>
-        <p>
-          I'm a second-year student at Rice University in Houston, TX, and I love the side of a brand
-          people actually see: the post that makes you stop scrolling, the table you walk up to on
-          the way to class, the drink you end up recommending to your friends.
-        </p>
-        <p>
-          Right now I'm a Campus Brand Ambassador for OLIPOP and part of the content creation team
-          at PhiraHealth, where I edit Reels and videos to reach a broader audience and build a
-          consumer following. I bring a genuine voice, quick turnarounds, and honest feedback to
-          every brand I work with.
-        </p>
-        <p>
-          When I'm not creating, you can find me trying new coffee spots or out on a run.
-        </p>
-      </div>
-      <ul class="about-tags">
-        <li>📱 Instagram &amp; TikTok content</li>
-        <li>🎬 Filming &amp; editing Reels and TikToks</li>
-        <li>🥤 Campus events &amp; tabling</li>
-        <li>💬 Email &amp; in-person outreach</li>
-        <li>📝 Product feedback for brand teams</li>
-        <li>🎤 Public speaking &amp; workshops</li>
-      </ul>
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2>the <em>tl;dr</em> on me</h2>
+      <p>
+        I'm a second-year at Rice University in Houston, and I love the side of a brand
+        people actually see: the post that makes you stop scrolling, the table you walk up
+        to on the way to class, the drink you end up texting your friends about.
+      </p>
+      <p>
+        Right now I'm a Campus Brand Ambassador for OLIPOP and on the content creation team
+        at PhiraHealth, where I edit Reels and videos to reach a broader audience and build a
+        consumer following. Before that, I ran social for Sapneil Tutoring and started its
+        TikTok from zero. I film it, I edit it, I post it.
+      </p>
     </div>
-  </section>
 
-  <!-- ============ BRANDS I'VE WORKED WITH ============ -->
-  <section class="brands">
-    <p class="eyebrow">Brands &amp; teams I've worked with</p>
-    <div class="brand-list">
-      <span>OLIPOP</span>
-      <span>PhiraHealth</span>
-      <span>Sapneil Tutoring</span>
-      <span>Rice University OURI</span>
-    </div>
+    <aside class="facts">
+      <p class="facts-title">currently…</p>
+      <ul>
+        <li><span>☕</span> trying every new coffee spot</li>
+        <li><span>🏃‍♀️</span> out on a run</li>
+        <li><span>📖</span> reading <em>The Working Poor</em></li>
+        <li><span>🎬</span> editing a Reel (always)</li>
+      </ul>
+      <span class="note note-facts">fun facts!</span>
+    </aside>
   </section>
 
   <!-- ============ EXPERIENCE ============ -->
-  <section id="experience" class="section campaigns">
-    <h2>Experience</h2>
-    <p class="section-intro">Where I've created content and represented brands.</p>
-    <div class="campaign-grid grid-2">
-      <article class="campaign-card">
+  <section id="experience" class="work">
+    <h2>where I've been <em>posting</em></h2>
+    <div class="cards">
+      <article class="card pink">
         <span class="tag">Campus Brand Ambassador</span>
         <h3>OLIPOP</h3>
-        <p class="when">Fall 2026 – Present</p>
+        <p class="when">Fall 2026 – now</p>
         <ul>
           <li>Handed out 2,000+ cans to 1,000+ students through tabling, residential college, and promotional events.</li>
           <li>Marketed the brand through Instagram and TikTok content, email, and in-person outreach.</li>
-          <li>Met program deadlines and shared timely product feedback with the brand team.</li>
+          <li>Hit every program deadline and shared timely product feedback with the brand team.</li>
         </ul>
       </article>
-      <article class="campaign-card">
+
+      <article class="card yellow">
         <span class="tag">Content Creation Team</span>
         <h3>PhiraHealth</h3>
-        <p class="when">Present</p>
+        <p class="when">now</p>
         <ul>
           <li>Edit Reels and videos for <a href="https://www.instagram.com/phirahealth/" target="_blank" rel="noopener">@phirahealth</a> to reach a broader audience.</li>
-          <li>Help develop a consumer audience for the brand on social media.</li>
+          <li>Help grow a consumer audience for the brand on social media.</li>
         </ul>
       </article>
-      <article class="campaign-card">
-        <span class="tag">Peer Ambassador</span>
-        <h3>OURI @ Rice University</h3>
-        <p class="when">Fall 2026 – Present</p>
-        <ul>
-          <li>Host workshops and reunion events, and make announcements to the student body.</li>
-          <li>Advise students one-on-one and give feedback to staff to improve outreach.</li>
-        </ul>
-      </article>
-      <article class="campaign-card">
+
+      <article class="card mint">
         <span class="tag">Social Media Manager</span>
         <h3>Sapneil Tutoring</h3>
         <p class="when">Dec 2023 – May 2025</p>
         <ul>
-          <li>Produced Reels, Instagram posts, and Instagram Stories for the business.</li>
-          <li>Founded the brand's TikTok account and posted TikToks regularly.</li>
-          <li>Filmed and edited all content myself.</li>
+          <li>Produced Reels, Instagram posts, and Instagram Stories.</li>
+          <li>Founded the brand's TikTok and posted TikToks regularly.</li>
+          <li>Filmed and edited everything myself.</li>
+        </ul>
+      </article>
+
+      <article class="card lilac">
+        <span class="tag">Peer Ambassador</span>
+        <h3>OURI @ Rice</h3>
+        <p class="when">Fall 2026 – now</p>
+        <ul>
+          <li>Host workshops and reunion events, and make announcements to the student body.</li>
+          <li>Advise students one-on-one and give feedback to staff to improve outreach.</li>
         </ul>
       </article>
     </div>
   </section>
 
   <!-- ============ SERVICES ============ -->
-  <section id="services" class="section">
-    <h2>What I Offer</h2>
-    <div class="services-grid">
-      <article class="service">
-        <div class="icon">🎬</div>
-        <h3>UGC Content</h3>
-        <p>Authentic videos and photos brands can post or run as ads: unboxings, reviews, tutorials, and more.</p>
-      </article>
-      <article class="service">
-        <div class="icon">💖</div>
-        <h3>Brand Ambassador</h3>
-        <p>Long-term partnerships where I represent your brand across my channels and in real life.</p>
-      </article>
-      <article class="service">
-        <div class="icon">📅</div>
-        <h3>Social Media Management</h3>
-        <p>Content calendars, graphics, captions, posting, and community engagement.</p>
-      </article>
+  <section id="services" class="services">
+    <h2>what I can do <em>for you</em></h2>
+    <div class="offer-row">
+      <div class="offer"><span class="num">01</span><h3>UGC content</h3><p>Real-person videos and photos you can post or run as ads: unboxings, reviews, day-in-my-life.</p></div>
+      <div class="offer"><span class="num">02</span><h3>Brand ambassador</h3><p>I'll rep you online and on campus: content, events, tabling, and honest feedback from your target audience.</p></div>
+      <div class="offer"><span class="num">03</span><h3>Social media management</h3><p>Planning, filming, editing, captions, and posting across Instagram and TikTok.</p></div>
     </div>
-  </section>
 
-  <!-- ============ SKILLS & TOOLS ============ -->
-  <section class="section skills">
-    <h2>Skills &amp; Tools</h2>
-    <div class="skill-list">
-      <span>Instagram</span><span>TikTok</span><span>Reels</span><span>Instagram Stories</span><span>Filming</span><span>Video Editing</span>
-      <span>Event Marketing</span><span>Tabling</span><span>Email Outreach</span>
-      <span>Public Speaking</span><span>Product Feedback</span><span>Excel</span><span>Word</span><span>Outlook</span>
+    <div class="skills">
+      <span>Instagram</span><span>TikTok</span><span>Reels</span><span>Stories</span><span>Filming</span><span>Video editing</span>
+      <span>Event marketing</span><span>Tabling</span><span>Email outreach</span><span>Public speaking</span><span>Product feedback</span>
     </div>
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section id="contact" class="section contact">
-    <h2>Let's Work Together</h2>
-    <p class="section-intro">Have a product or campaign in mind? I'd love to hear about it.</p>
-    <div class="contact-links">
-      <a href="mailto:collegejenniferhan@gmail.com" class="btn btn-primary">✉️ Email Me</a>
-      <a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
-      <a href="resume.pdf" target="_blank" class="btn btn-outline">Resume</a>
+  <section id="contact" class="contact">
+    <p class="note note-contact">don't be shy!</p>
+    <h2>let's make something <em>scroll-stopping.</em></h2>
+    <div class="buttons center">
+      <a href="mailto:collegejenniferhan@gmail.com" class="btn btn-hot">email me ✉</a>
+      <a href="https://www.instagram.com/jenniferhgrace/" target="_blank" rel="noopener" class="btn btn-line">Instagram ↗</a>
+      <a href="https://www.linkedin.com/in/jennifer-han1/" target="_blank" rel="noopener" class="btn btn-line">LinkedIn ↗</a>
+      <a href="resume.pdf" target="_blank" class="btn btn-line">resume ↗</a>
     </div>
   </section>
 
   <footer>
-    <p>&copy; 2026 Jen Han · Content Creator &amp; Marketer</p>
+    <span>© 2026 Jen Han</span>
+    <span>made with iced coffee in Houston, TX</span>
   </footer>
 
 <script>
