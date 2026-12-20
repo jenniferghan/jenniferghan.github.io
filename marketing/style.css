@@ -250,3 +250,6 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .niches h2 { margin-bottom: 28px; }
 .niches ul { list-style: none; padding: 0; margin: 0 auto; max-width: 900px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 14px; }
 .niches li { border: 1px solid var(--rose); border-radius: 999px; padding: 10px 22px; font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; color: var(--rose); background: #fff; }
+.ig-item { display: flex; flex-direction: column; align-items: center; }
+.ig-item .cap { display: block; margin-top: 12px; font-family: "Josefin Sans", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .66rem; }
+.ig-row { align-items: flex-start; }
