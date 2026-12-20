@@ -273,3 +273,9 @@ footer { display: flex; justify-content: space-between; padding: 18px 5vw; backg
 .ip-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 900px; margin: 0 auto; }
 .ip-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; display: block; background: var(--dust); }
 @media (max-width: 600px) { .ip-gallery { grid-template-columns: repeat(2, 1fr); gap: 8px; } }
+
+/* IG posts: always three in one row (cards shrink to fit) */
+.ig-row { flex-wrap: nowrap; gap: 3vw; max-width: 1080px; margin: 0 auto; }
+.ig-item { flex: 0 1 320px; min-width: 0; }
+.ig-item .ig-card { width: 100%; max-width: 320px; }
+@media (max-width: 600px) { .ig-row { flex-wrap: wrap; } .ig-item { flex-basis: 100%; } }
