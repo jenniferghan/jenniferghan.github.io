@@ -191,3 +191,6 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
 .tiktoks { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-bottom: 70px; }
 .tiktoks .tiktok-embed { margin: 0 !important; min-width: 300px; max-width: 340px; border-radius: 14px; overflow: hidden; }
 .tiktoks .tiktok-embed section a { display: block; padding: 40px 20px; background: var(--shell); border-radius: 14px; text-decoration: none; color: var(--deep); font-family: "Instrument Serif", serif; font-style: italic; font-size: 1.3rem; }
+.tt-item { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.tt-item figcaption { margin-top: 12px; font-size: .9rem; color: var(--muted); }
+.tt-item figcaption strong { font-family: "Instrument Serif", serif; font-weight: 400; font-style: italic; font-size: 1.2rem; color: var(--deep); }
